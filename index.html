@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rameez | Backend, Java and Cloud</title>
+<meta name="description" content="Portfolio of Rameez, a Computer Engineering student at VIT Pune working on backend development, Java and cloud technologies.">
+<meta name="theme-color" content="#0f1115">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23171a21'/><path d='M10 24V8h7a5 5 0 0 1 1 9.900L23 24M10 18h7' fill='none' stroke='%235b9bff' stroke-width='3.200'/></svg>">
+<link rel="preload" href="assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+<canvas id="stage" aria-hidden="true"></canvas>
+<div id="veil" aria-hidden="true"></div>
+
+<header class="bar">
+  <a class="mark" href="#top" data-text="name"></a>
+  <nav aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button id="sound" type="button" aria-pressed="false">Sound off</button>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="pin">
+      <div class="hero-text">
+        <h1 data-text="name"></h1>
+        <p class="title" data-text="title"></p>
+        <p class="focus" data-text="focus"></p>
+        <div class="actions">
+          <a class="btn solid" href="#projects">See my projects</a>
+          <a class="btn" data-link="github">GitHub</a>
+          <a class="btn" data-link="resume">Resume</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" aria-label="About">
+    <span class="anchor" id="about"></span>
+    <div class="pin" id="cards"></div>
+  </section>
+
+  <section class="work" id="projects">
+    <h2>Projects</h2>
+    <div id="featured"></div>
+    <h3 class="more-title">More on GitHub</h3>
+    <ul id="more"></ul>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="contact-text">
+      <h2>Let's build something.</h2>
+      <p>I'm looking to learn from real backend work. If you have a project or an internship in mind, say hello.</p>
+      <div class="actions" id="links"></div>
+    </div>
+  </section>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>
