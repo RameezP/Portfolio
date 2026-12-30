@@ -30,41 +30,39 @@ export const about = {
   ],
 };
 
-// flow: the steps drawn in the diagram. hub: true draws the first item as a centre
-// that the others connect to, for things that do not run in a fixed order.
+// cover: the picture for the project, drawn in covers.js.
 export const featured = [
   {
     name: 'AI Threat Modelling System',
+    cover: 'threat',
     what: 'A multi-agent platform that drafts security requirements, traces every threat and writes a structured risk report for a person to approve.',
     did: "Worked on Team 3's agents: development, testing, pipeline integration and frontend integration.",
     tech: ['Python', 'FastAPI', 'Ollama', 'PostgreSQL', 'MITRE ATT&CK', 'CAPEC'],
-    flow: ['Threat data', 'Requirements agent', 'Trace & audit agent', 'Consistency agent', 'Human review'],
     code: 'https://github.com/RameezP/AI-Threat-Model-Team-3',
   },
   {
     name: 'Kintsu Care',
+    cover: 'care',
     what: 'An oncology care platform that gives clinical teams, pharmacy, nursing, patients and administrators their own role-based view of one care process.',
     did: 'Worked on system architecture, role-based workflows, user stories and clinical safety logic.',
     tech: ['React', 'FastAPI', 'REST APIs', 'SQL', 'FHIR / HL7 concepts'],
-    hub: true,
-    flow: ['Care workflow', 'Clinical team', 'Pharmacy', 'Nursing', 'Patients', 'Administration'],
     live: 'https://kintsu-oncology-mvp.onrender.com',
     liveNote: 'Free hosting, so it can take a minute to wake up',
   },
   {
     name: 'ChurnShield',
+    cover: 'churn',
     what: 'Predicts which telecom customers are likely to leave, explains why, and sorts them by risk so a team knows who to contact first.',
     did: 'Worked on data preprocessing, feature engineering, model training and tuning, risk classification and SHAP explanations.',
     tech: ['Python', 'Pandas', 'Scikit-learn', 'XGBoost', 'Optuna', 'SHAP'],
-    flow: ['Customer data', 'Preprocessing', 'XGBoost model', 'SHAP explanation', 'Risk level'],
     code: 'https://github.com/RameezP/ChurnShield',
   },
   {
     name: 'DermaVision AI',
+    cover: 'derma',
     what: 'Reads a face photo to find skin lesions, map facial zones, measure pigmentation and show progress over time.',
     did: 'Integrated YOLO detection, facial landmark mapping and OpenCV analysis with the backend and frontend.',
     tech: ['Python', 'FastAPI', 'React', 'YOLOv8', 'MediaPipe', 'OpenCV'],
-    flow: ['Face photo', 'YOLOv8 lesions', 'MediaPipe zones', 'OpenCV pigmentation', 'Skin report'],
     code: 'https://github.com/RameezP/VIBE-CODERS',
     codeLabel: 'Read the overview',
   },
